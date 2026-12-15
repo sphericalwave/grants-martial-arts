@@ -4,29 +4,21 @@ title: "Class Schedule | Grant's Martial Arts, Dartmouth NS"
 description: "Live weekly class schedule for BJJ, Muay Thai and kids classes at Grant's Martial Arts in Dartmouth, Nova Scotia. See times and coaches, and book your spot."
 permalink: /schedule
 ---
-  <div class="page-hero" style="position:relative; overflow:hidden;">
-    <img loading="lazy" src="{{ '/images/' | relative_url }}hero-schedule.webp" alt="" style="position:absolute;right:0;top:0;height:100%;width:50%;object-fit:cover;filter:grayscale(0.7);opacity:0.25;border-radius:0 0 0 var(--radius-card);" />
-    <div style="position:relative;">
-      <div class="label mb-1">Weekly Training</div>
-      <h1 class="display" style="margin-bottom:0.5rem;">Class Schedule</h1>
-      <p style="color:var(--text-muted); font-size:1.0625rem; max-width:540px;">Live class times and coaches. Pick a class to book your spot.</p>
-    </div>
-  </div>
-
-  <div class="container" style="padding-bottom:5rem;">
-
-    <!-- Free trial banner -->
-    <div style="background:rgba(59,130,246,0.08); border:1px solid rgba(59,130,246,0.22); border-radius:1rem; padding:1.25rem 1.5rem; margin-bottom:2rem; display:flex; align-items:center; gap:1rem; flex-wrap:wrap; justify-content:space-between;">
-      <div>
-        <div style="font-weight:700; font-size:0.9375rem;">New to Grant's?</div>
-        <div style="font-size:0.875rem; color:var(--text-muted);">Experience world-class coaching with a complimentary trial class — any program, any level.</div>
+<header class="page-head plain">
+  <div class="container">
+    <div class="page-head-copy">
+      <h1 class="display">Class schedule</h1>
+      <p class="lead">Live class times and coaches. Pick a class to book your spot. New to Grant's? Your first class is free.</p>
+      <div class="actions">
+        <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a free trial</a>
       </div>
-      <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book Free Trial</a>
     </div>
-
-    <!-- Live Gymdesk schedule; started in app.js -->
-    <div class="schedule-card">
-      <div id="scheduleWidget" attr-gym="ApMYa"></div>
-    </div>
-
   </div>
+</header>
+
+<div class="container" style="padding-bottom:6rem;">
+  <!-- Live Gymdesk schedule; started in app.js -->
+  <div class="schedule-card">
+    <div id="scheduleWidget" attr-gym="ApMYa"></div>
+  </div>
+</div>

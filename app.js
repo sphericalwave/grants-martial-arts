@@ -53,23 +53,6 @@
     }
   }
 
-  /* ── BILLING TOGGLE ── */
-  const billingPrices = {
-    monthly: { single: '$110<span style="color:var(--text-muted);font-size:0.9375rem;">/mo + tax</span>', combo: '$130<span style="color:var(--text-muted);font-size:0.9375rem;">/mo + tax</span>' },
-    '6month': { single: '$600<span style="color:var(--text-muted);font-size:0.9375rem;"> + tax</span>', combo: '$720<span style="color:var(--text-muted);font-size:0.9375rem;"> + tax</span>' },
-    annual:   { single: '$1,080<span style="color:var(--text-muted);font-size:0.9375rem;"> + tax</span>', combo: '$1,320<span style="color:var(--text-muted);font-size:0.9375rem;"> + tax</span>' },
-  };
-
-  function switchBilling(btn, period) {
-    document.querySelectorAll('#billingTabs .sched-tab').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    const p = billingPrices[period];
-    document.getElementById('price-bjj-mt').innerHTML =
-      `<span style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--text);line-height:1;">${p.single}</span>`;
-    document.getElementById('price-bjj-mt-combo').innerHTML =
-      `<span style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--primary);line-height:1;">${p.combo}</span>`;
-  }
-
   /* ── INIT ── */
   if (document.getElementById('scheduleWidget')) startGymdeskWidget('scheduleWidget', 'gymdesk-schedule', 'initSchedule');
   if (location.hash === '#book') openBooking();
