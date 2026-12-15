@@ -281,20 +281,11 @@
         <div>
           <div class="label mb-1">Weekly Schedule</div>
           <h2 class="headline-lg">Find Your Class</h2>
+          <p style="color:var(--text-muted); margin-top:0.5rem;">BJJ, Muay Thai and kids classes, Monday to Saturday. See live times and coaches.</p>
         </div>
         <a class="btn-secondary" href="#" onclick="showPage('schedule')">Full Schedule →</a>
       </div>
 
-      <div class="day-tabs mb-4" id="dayTabs">
-        <button class="day-tab active" onclick="switchDay(this,'mon')">Mon</button>
-        <button class="day-tab" onclick="switchDay(this,'tue')">Tue</button>
-        <button class="day-tab" onclick="switchDay(this,'wed')">Wed</button>
-        <button class="day-tab" onclick="switchDay(this,'thu')">Thu</button>
-        <button class="day-tab" onclick="switchDay(this,'fri')">Fri</button>
-        <button class="day-tab" onclick="switchDay(this,'sat')">Sat</button>
-      </div>
-
-      <div class="schedule-list" id="schedulePreview"></div>
     </div>
   </section>
 
@@ -446,7 +437,7 @@
     <div style="position:relative;">
       <div class="label mb-1">Weekly Training</div>
       <h1 class="display" style="margin-bottom:0.5rem;">Class Schedule</h1>
-      <p style="color:var(--text-muted); font-size:1.0625rem; max-width:540px;">Mon–Fri 12:00 PM–9:00 PM · Saturday 10:00 AM–2:00 PM · Closed Sunday</p>
+      <p style="color:var(--text-muted); font-size:1.0625rem; max-width:540px;">Live class times and coaches. Pick a class to book your spot.</p>
     </div>
   </div>
 
@@ -461,34 +452,10 @@
       <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book Free Trial</a>
     </div>
 
-    <!-- Day filter tabs -->
-    <div class="schedule-tabs" id="schedPageTabs">
-      <button class="sched-tab active" onclick="switchSchedPage(this,'all')">All Days</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'mon')">Monday</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'tue')">Tuesday</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'wed')">Wednesday</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'thu')">Thursday</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'fri')">Friday</button>
-      <button class="sched-tab" onclick="switchSchedPage(this,'sat')">Saturday</button>
+    <!-- Live Gymdesk schedule; started by showPage() in app.js -->
+    <div class="schedule-card">
+      <div id="scheduleWidget" attr-gym="ApMYa"></div>
     </div>
-
-    <!-- Discipline legend -->
-    <div style="display:flex; gap:0.625rem; flex-wrap:wrap; margin-bottom:1.5rem;">
-      <span class="discipline-badge bjj">BJJ</span>
-      <span class="discipline-badge muaythai">Muay Thai</span>
-      <span class="discipline-badge mma">MMA</span>
-      <span class="discipline-badge ajj">AJJ / Nogi</span>
-      <span class="discipline-badge kids">Kids</span>
-    </div>
-
-    <div class="sched-header-row">
-      <span>Time</span>
-      <span>Class</span>
-      <span>Discipline</span>
-      <span>Level</span>
-    </div>
-
-    <div class="full-schedule" id="fullSchedule"></div>
 
   </div>
 </div><!-- /page-schedule -->
@@ -1354,8 +1321,8 @@
     <button class="booking-close" onclick="closeBooking()" aria-label="Close">✕</button>
   </div>
   <div class="booking-body">
-    <!-- Gymdesk booking widget; its script is loaded by openBooking() in app.js -->
-    <div class="gymdesk-booking" attr-gym="ApMYa" attr-schedule="ArM7b" attr-form="lGRMY" attr-stepsvisibility="visible"></div>
+    <!-- Gymdesk booking widget; started by openBooking() in app.js -->
+    <div id="bookingWidget" attr-gym="ApMYa" attr-schedule="ArM7b" attr-form="lGRMY" attr-stepsvisibility="visible"></div>
     <p class="booking-help">Trouble booking? Call <a href="tel:9024717052">(902) 471-7052</a> or email <a href="mailto:info@grantsmartialarts.ca">info@grantsmartialarts.ca</a>.</p>
   </div>
 </dialog>
