@@ -4,6 +4,8 @@ title: "Grant's Martial Arts Academy | BJJ & Muay Thai, Dartmouth NS"
 description: "Jiu jitsu and Muay Thai classes for adults, jiu jitsu for kids, and an MMA team in Dartmouth, Nova Scotia. Book a free trial class."
 ---
 <section class="hero">
+  <!-- Placeholder montage. Replace video/hero.mp4 and images/hero-poster.webp, keeping the names. -->
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline poster="{{ '/images/' | relative_url }}hero-poster.webp" src="{{ '/video/hero.mp4' | relative_url }}?v={{ site.time | date: '%s' }}" aria-hidden="true" tabindex="-1"></video>
   <div class="container hero-inner">
     <div class="hero-copy">
       <h1 class="display">Learn to fight from a former UFC #1 contender</h1>
@@ -18,6 +20,9 @@ description: "Jiu jitsu and Muay Thai classes for adults, jiu jitsu for kids, an
       <img src="{{ '/images/' | relative_url }}tj-grant-cutout.webp" width="900" height="1614" alt="TJ Grant wearing a Grant's Martial Arts shirt and boxing gloves" />
     </div>
   </div>
+  <button class="hero-pause" id="heroPause" onclick="toggleHeroVideo()" aria-label="Pause background video">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="icon-pause" d="M3 1h4v14H3zM9 1h4v14H9z"/><path class="icon-play" d="M3 1l11 7-11 7z"/></svg>
+  </button>
 </section>
 
 <div class="mat">

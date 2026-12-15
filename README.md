@@ -4,7 +4,8 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Mobile
 
 - One HTML file per page (`schedule.html` is served at `/schedule`), each starting with its title, Google description and address.
 - `_layouts/default.html` holds the shared page shell; `_includes/` holds the menu, footer and booking lightbox.
-- **Look:** the site is laid out like the gym: white wall, black pads, blue mat. Buttons are pills, photos have rounded corners, and flame orange is only used for booking a free trial. `_includes/mark.html` is the logo as a vector.
+- **Look:** the site is laid out like the gym: white wall, black pads, blue mat. Buttons are pills, photos have rounded corners, and flame orange is only used for booking a free trial. `_includes/mark.html` is the logo as a vector. The logo is always black and red, never white, so put it on a light background.
+- **Header video:** `video/hero.mp4` on the Home page is a placeholder made from photos. To replace it, keep the same file names and update `images/hero-poster.webp`, the still shown while it loads.
 - **Photos:** use real photos of the gym and its people. `page-mma` and `page-facility` are frames from the gym's YouTube channel.
 - `pricing.html`, `trial.html` and `contact.html` forward addresses from the old Wix site.
 - **Moving to grantsmartialarts.ca:** change `url` and `baseurl` in `_config.yml`, then set the custom domain in GitHub Pages settings.
