@@ -4,8 +4,8 @@ Single-page app (`index.html`) for [grantsmartialarts.ca](https://www.grantsmart
 
 ## Pages
 
-- **Home** — hero, programs grid, schedule preview, philosophy, YouTube, Instagram strip
-- **Schedule** — full weekly class table with day/discipline filters
+- **Home** — hero, programs grid, schedule link, philosophy, YouTube, Instagram strip
+- **Schedule** — live Gymdesk schedule widget
 - **Programs** — Gi BJJ, No-Gi BJJ, Muay Thai, Kids, Open Mat, MMA Team, Roll Like a Girl — with live-site images + pricing
   - **MMA Team** (`page-prog-mma`) — young FLA competitive team mentored by TJ Grant. Roster: Matt "Tiger" Harnish (#1 contender 145lb), Breton "The Weapon" Maloney (FLA 135lb champ), James Richardson, Dylan "Candyman" Benjamin, Evan "ET" Thom. Links to [fightleagueatlantic.com](https://www.fightleagueatlantic.com).
   - **Roll Like a Girl** (`page-prog-rlag`) — women's BJJ team program, all levels welcome
@@ -18,14 +18,8 @@ Single-page app (`index.html`) for [grantsmartialarts.ca](https://www.grantsmart
 
 ## Outstanding: Things That Need Fixing
 
-### 1. Class Schedule
-The schedule data in `index.html` (search `const schedule = {`) is **placeholder** — not the real timetable. Needs to be replaced with the actual weekly schedule once confirmed.
-
-**What's known so far (from Instagram/site):**
-- Mon: 12pm GI BJJ · 5pm Kids 7+ · 6:15pm GI BJJ · 7:30pm Muay Thai
-- Wed: 12pm GI BJJ
-- Sat: 9am Kids 4–6 · Kids 7+ (time TBC)
-- Tue / Thu / Fri / Sun: unknown
+### 1. Class Schedule (done)
+The Schedule page embeds Gymdesk's live schedule widget, so timetable changes are made in Gymdesk.
 
 ### 2. Instagram Feed
 The Instagram strip on the Home page is currently **placeholder gradient tiles** linking to the profile. Needs real post images.
