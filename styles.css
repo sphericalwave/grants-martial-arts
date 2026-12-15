@@ -40,8 +40,8 @@
       -webkit-backdrop-filter: blur(20px);
       background: rgba(10,13,20,0.82);
       border-bottom: 1px solid var(--border);
-      /* logo lines up with .container on wide screens; Sign Up stays at the edge */
-      padding: 0 var(--gutter) 0 max(var(--gutter), calc((100% - 1280px) / 2 + var(--gutter)));
+      /* both ends line up with .container on wide screens */
+      padding: 0 max(var(--gutter), calc((100% - 1280px) / 2 + var(--gutter)));
       height: 64px;
       display: flex;
       align-items: center;
