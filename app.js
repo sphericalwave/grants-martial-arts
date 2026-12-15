@@ -51,7 +51,6 @@
     const drawerEl = document.getElementById('drawer-' + id);
     if (drawerEl) drawerEl.classList.add('active');
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    if (id === 'survey') loadBookingWidget();
   }
 
   function toggleMobileNav() {
@@ -114,11 +113,34 @@
     renderFullSchedule(filter);
   }
 
-  /* ── GYMDESK BOOKING WIDGET ── */
-  // Loaded on first visit to the booking page: the widget sizes its iframe on
-  // load, which fails while the page is still display:none.
+  /* ── BOOKING LIGHTBOX (GYMDESK) ── */
+  const bookingDialog = document.getElementById('bookingDialog');
   let bookingWidgetLoaded = false;
+  let bookingScrollY = 0;
 
+  function openBooking() {
+    bookingScrollY = window.scrollY;
+    document.body.classList.add('booking-open');
+    bookingDialog.showModal();
+    loadBookingWidget();
+  }
+
+  function closeBooking() {
+    bookingDialog.close();
+  }
+
+  // 'close' also fires for Esc. Gymdesk scrolls the page behind the lightbox
+  // between steps, so put the visitor back where they were.
+  bookingDialog.addEventListener('close', () => {
+    document.body.classList.remove('booking-open');
+    window.scrollTo({ top: bookingScrollY, behavior: 'instant' });
+  });
+  bookingDialog.addEventListener('click', e => {
+    if (e.target === bookingDialog) closeBooking();
+  });
+
+  // Loaded on first open: the widget sizes its iframe on load, which fails
+  // while the lightbox is still hidden.
   function loadBookingWidget() {
     if (bookingWidgetLoaded) return;
     bookingWidgetLoaded = true;

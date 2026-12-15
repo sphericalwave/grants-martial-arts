@@ -835,24 +835,56 @@
     .technique-list li::before { content: '—'; color: var(--primary); font-weight: 700; }
 
     /* ────────────────────────────────────────────
-       TRIAL BOOKING PAGE
+       BOOKING LIGHTBOX
     ──────────────────────────────────────────── */
-    .survey-container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 4rem var(--gutter);
-    }
-
-    /* Gymdesk's widget is light-themed, so it sits on a white card */
-    .booking-card {
-      background: #fff;
+    /* White because Gymdesk's widget is light-themed */
+    .booking-dialog {
+      width: min(760px, calc(100vw - 1.5rem));
+      max-height: calc(100dvh - 1.5rem);
+      margin: auto;
+      padding: 0;
+      border: none;
       border-radius: var(--radius-card);
-      padding: 1rem;
-      min-height: 400px;
+      background: #fff;
+      color: var(--bg);
       overflow: hidden;
     }
-    .booking-help { margin-top: 1.5rem; font-size: 0.875rem; color: var(--text-muted); }
-    .booking-help a { color: var(--primary-dim); }
+    .booking-dialog[open] { display: flex; flex-direction: column; }
+    .booking-dialog::backdrop { background: rgba(0,0,0,0.75); }
+    body.booking-open { overflow: hidden; }
+
+    .booking-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0.75rem 0.75rem 1.5rem;
+      border-bottom: 1px solid #e6e6e6;
+      flex-shrink: 0;
+    }
+    .booking-close {
+      width: 44px; height: 44px;
+      border: none;
+      border-radius: 50%;
+      background: #f2f2f2;
+      color: var(--bg);
+      font-size: 1.125rem;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .booking-close:hover { background: #e6e6e6; }
+
+    .booking-body { overflow-y: auto; overscroll-behavior: contain; padding: 1rem; }
+    .gymdesk-booking { min-height: 400px; }
+    .gymdesk-booking:empty::before {
+      content: 'Loading booking form…';
+      display: block;
+      padding: 3rem 0;
+      text-align: center;
+      color: #5a6b80;
+    }
+    .booking-help { margin-top: 1rem; font-size: 0.875rem; text-align: center; color: #5a6b80; }
+    .booking-help a { color: #1d4ed8; }
 
     /* ── UTILITY ── */
     .text-center { text-align: center; }

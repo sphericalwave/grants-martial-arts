@@ -12,7 +12,7 @@ Single-page app (`index.html`) for [grantsmartialarts.ca](https://www.grantsmart
 - **Instructors** — TJ Grant, Alex MacDonald, supporting coaches
 - **Facility** — photos, stats, Google Maps embed
 - **Members** — portal links (GymDesk)
-- **Book a Trial** (`page-survey`) — Gymdesk booking widget
+- **Book a Trial** (`bookingDialog`) — lightbox with the Gymdesk booking widget, opened from any page
 
 ---
 

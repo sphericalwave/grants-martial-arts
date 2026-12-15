@@ -45,7 +45,7 @@
     <li><a href="#" onclick="showPage('instructors'); closeMobileNav()" id="nav-instructors">Instructors</a></li>
     <li><a href="#" onclick="showPage('facility'); closeMobileNav()" id="nav-facility">Facility</a></li>
     <li><a href="#" onclick="showPage('portal'); closeMobileNav()" id="nav-portal">Members</a></li>
-    <li><a href="#" onclick="showPage('survey'); closeMobileNav()" id="nav-survey">Book a Trial</a></li>
+    <li><a href="#" onclick="closeMobileNav(); openBooking(); return false;">Book a Trial</a></li>
   </ul>
   <a class="nav-cta" href="https://grants-martial-arts-academy.gymdesk.com/signup" target="_blank" rel="noopener">Sign Up</a>
   <button class="nav-burger" id="navBurger" onclick="toggleMobileNav()" aria-label="Menu">
@@ -72,7 +72,7 @@
     <a href="#" onclick="showPage('instructors'); closeMobileNav()" id="drawer-instructors">Instructors</a>
     <a href="#" onclick="showPage('facility'); closeMobileNav()" id="drawer-facility">Facility</a>
     <a href="#" onclick="showPage('portal'); closeMobileNav()" id="drawer-portal">Members</a>
-    <a href="#" onclick="showPage('survey'); closeMobileNav()" id="drawer-survey">Book a Trial</a>
+    <a href="#" onclick="closeMobileNav(); openBooking(); return false;">Book a Trial</a>
   </div>
   <div class="nav-drawer-footer">
     <a class="btn-primary" href="https://grants-martial-arts-academy.gymdesk.com/signup" target="_blank" rel="noopener" style="width:100%; justify-content:center;">Sign Up</a>
@@ -121,7 +121,7 @@
           World-class BJJ, Muay Thai, and MMA training in an ego-free environment. Whether you're stepping on the mat for the first time or competing at the highest level — this is where champions are built.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book Free Trial →</a>
           <a class="btn-secondary" href="#programs-section">Explore Programs</a>
         </div>
       </div>
@@ -234,7 +234,7 @@
           <div class="prog-icon" style="margin-bottom:0;">🎯</div>
           <h3 class="prog-title" style="color: var(--primary);">Not Sure Where to Start?</h3>
           <p class="prog-desc">Book a free trial class. Try any program, no commitment required.</p>
-          <a class="btn-primary" href="#" onclick="showPage('survey')" style="margin-top:0.5rem;">Get Started</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;" style="margin-top:0.5rem;">Get Started</a>
         </div>
       </div>
     </div>
@@ -376,7 +376,7 @@
           <h2 class="headline-lg">Ready to Step on the Mat?</h2>
           <p>First class is always free. No experience needed. Just show up.</p>
         </div>
-        <a class="btn-dark" href="#" onclick="showPage('survey')">Book Your Free Trial Today →</a>
+        <a class="btn-dark" href="#" onclick="openBooking(); return false;">Book Your Free Trial Today →</a>
       </div>
     </div>
   </section>
@@ -476,7 +476,7 @@
         <div style="font-weight:700; font-size:0.9375rem;">New to Grant's?</div>
         <div style="font-size:0.875rem; color:var(--text-muted);">Experience world-class coaching with a complimentary trial class — any program, any level.</div>
       </div>
-      <a class="btn-primary" href="#" onclick="showPage('survey')">Book Free Trial</a>
+      <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book Free Trial</a>
     </div>
 
     <!-- Day filter tabs -->
@@ -569,23 +569,6 @@
   </div>
 </div><!-- /page-portal -->
 
-
-<!-- ═══════════════════════════════════════════════════════
-     TRIAL BOOKING PAGE
-═══════════════════════════════════════════════════════ -->
-<div id="page-survey" class="page">
-  <div class="survey-container">
-
-    <div class="label mb-2">Trial Booking</div>
-    <h1 class="headline-lg mb-3">Book Your Trial Class</h1>
-    <!-- Gymdesk booking widget; its script is loaded by loadBookingWidget() in app.js -->
-    <div class="booking-card">
-      <div class="gymdesk-booking" attr-gym="ApMYa" attr-schedule="ArM7b" attr-form="lGRMY" attr-stepsvisibility="visible"></div>
-    </div>
-    <p class="booking-help">Trouble booking? Call <a href="tel:9024717052">(902) 471-7052</a> or email <a href="mailto:info@grantsmartialarts.ca">info@grantsmartialarts.ca</a>.</p>
-
-  </div>
-</div><!-- /page-survey -->
 
 
 <!-- ═══════════════════════════════════════════════════════
@@ -722,7 +705,7 @@
           <h2 class="headline-lg">Train With the Best.</h2>
           <p>Book a free trial and get on the mat with our coaches.</p>
         </div>
-        <a class="btn-dark" href="#" onclick="showPage('survey')">Book Your Free Trial →</a>
+        <a class="btn-dark" href="#" onclick="openBooking(); return false;">Book Your Free Trial →</a>
       </div>
     </div>
 
@@ -853,7 +836,7 @@
         <p>First class is always free. No commitment required.</p>
       </div>
       <div style="display:flex; gap:1rem; flex-wrap:wrap;">
-        <a class="btn-dark" href="#" onclick="showPage('survey')">Book a Trial →</a>
+        <a class="btn-dark" href="#" onclick="openBooking(); return false;">Book a Trial →</a>
         <a class="btn-secondary" href="https://www.grantsmartialarts.ca/pricing" target="_blank" rel="noopener">View Pricing</a>
       </div>
     </div>
@@ -891,7 +874,7 @@
           <li style="font-size:0.875rem; color:var(--text-muted); display:flex; gap:0.5rem; align-items:flex-start;"><span style="color:var(--primary); font-weight:700; margin-top:1px;">✓</span> All skill levels welcome</li>
           <li style="font-size:0.875rem; color:var(--text-muted); display:flex; gap:0.5rem; align-items:flex-start;"><span style="color:var(--primary); font-weight:700; margin-top:1px;">✓</span> Open mat access</li>
         </ul>
-        <a class="btn-secondary" href="#" onclick="showPage('survey')" style="width:100%; justify-content:center;">Book a Trial</a>
+        <a class="btn-secondary" href="#" onclick="openBooking(); return false;" style="width:100%; justify-content:center;">Book a Trial</a>
       </div>
 
       <!-- BJJ & MT -->
@@ -910,7 +893,7 @@
           <li style="font-size:0.875rem; color:var(--text-muted); display:flex; gap:0.5rem; align-items:flex-start;"><span style="color:var(--primary); font-weight:700; margin-top:1px;">✓</span> Open mat + all open sessions</li>
           <li style="font-size:0.875rem; color:var(--text-muted); display:flex; gap:0.5rem; align-items:flex-start;"><span style="color:var(--primary); font-weight:700; margin-top:1px;">✓</span> Best value for serious training</li>
         </ul>
-        <a class="btn-primary" href="#" onclick="showPage('survey')" style="width:100%; justify-content:center;">Book a Trial</a>
+        <a class="btn-primary" href="#" onclick="openBooking(); return false;" style="width:100%; justify-content:center;">Book a Trial</a>
       </div>
 
       <!-- Drop-in / Punch Pass -->
@@ -1022,7 +1005,7 @@
         <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Advanced classes assume a working knowledge of the basics and cover competition strategies, advanced guard systems, and live positional sparring. Open mat sessions give you unstructured time to flow with training partners at your own pace.</p>
         <p style="color:var(--text-muted);line-height:1.7;">Belt promotions are earned — not bought. Progress is recognised when you're ready, guided by our black belt coaching staff led by Alex MacDonald and TJ Grant.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('schedule')">View Schedule</a>
         </div>
       </div>
@@ -1132,7 +1115,7 @@
         <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Beginner classes cover stance, guard, basic strikes, and footwork. Intermediate and advanced sessions focus on combinations, clinch work, pad rounds, and controlled sparring.</p>
         <p style="color:var(--text-muted);line-height:1.7;">No experience needed to start. Hand wraps required — available for purchase at the gym.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('schedule')">View Schedule</a>
         </div>
       </div>
@@ -1175,7 +1158,7 @@
         <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Our coaches have extensive experience working with youth athletes and understand how to hold attention, build confidence in shy kids, and keep the energy positive for everyone.</p>
         <p style="color:var(--text-muted);line-height:1.7;">Sibling discounts available. No martial arts experience required — just a willingness to learn and move.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('programs')">See Pricing</a>
         </div>
       </div>
@@ -1217,7 +1200,7 @@
         <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Classes focus on building sequences from position, understanding when to attack vs. defend, and developing the mechanical clarity to apply technique under pressure. Jacob Moses teaches Friday evenings with an emphasis on creative guard play and passing chains.</p>
         <p style="color:var(--text-muted);line-height:1.7;">Recommended for athletes with at least some grappling experience. Blue belt or equivalent background suggested.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('schedule')">View Schedule</a>
         </div>
       </div>
@@ -1320,7 +1303,7 @@
         </a>
 
         <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('instructors')">Meet the Coaches</a>
         </div>
       </div>
@@ -1365,7 +1348,7 @@
         <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Classes are folded into the regular BJJ schedule, with the women's team training alongside and supporting each other through fundamentals, drilling, positional work, and live rolling. The culture here is tough but never intimidating — coaches and teammates actively create space for women to thrive at every level.</p>
         <p style="color:var(--text-muted);line-height:1.7;">No experience required. Come in, try a class, and see for yourself why the women's team at Grant's keeps growing.</p>
         <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
           <a class="btn-secondary" href="#" onclick="showPage('schedule')">View Schedule</a>
         </div>
       </div>
@@ -1395,6 +1378,19 @@
   </div>
 </div><!-- /page-prog-rlag -->
 
+
+<!-- ──────────────────────── BOOKING LIGHTBOX ──────────────────────── -->
+<dialog class="booking-dialog" id="bookingDialog" aria-labelledby="bookingTitle">
+  <div class="booking-header">
+    <h2 class="headline-md" id="bookingTitle">Book Your Trial Class</h2>
+    <button class="booking-close" onclick="closeBooking()" aria-label="Close">✕</button>
+  </div>
+  <div class="booking-body">
+    <!-- Gymdesk booking widget; its script is loaded by openBooking() in app.js -->
+    <div class="gymdesk-booking" attr-gym="ApMYa" attr-schedule="ArM7b" attr-form="lGRMY" attr-stepsvisibility="visible"></div>
+    <p class="booking-help">Trouble booking? Call <a href="tel:9024717052">(902) 471-7052</a> or email <a href="mailto:info@grantsmartialarts.ca">info@grantsmartialarts.ca</a>.</p>
+  </div>
+</dialog>
 
 <script src="app.js"></script>
 
@@ -1604,7 +1600,7 @@
         <h2 class="headline-lg">See It For Yourself.</h2>
         <p>Come in for a free trial class. The mats speak louder than any page can.</p>
       </div>
-      <a class="btn-dark" href="#" onclick="showPage('survey')">Book a Free Trial →</a>
+      <a class="btn-dark" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
     </div>
 
   </div>
