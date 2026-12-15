@@ -1,15 +1,17 @@
 # Grant's Martial Arts Academy — Site
 
-Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Dark theme, mobile-responsive, no framework. GitHub Pages builds it with Jekyll on every push to `main`, so there is no build step.
+Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Mobile-responsive, no framework. GitHub Pages builds it with Jekyll on every push to `main`, so there is no build step.
 
 - One HTML file per page (`schedule.html` is served at `/schedule`), each starting with its title, Google description and address.
 - `_layouts/default.html` holds the shared page shell; `_includes/` holds the menu, footer and booking lightbox.
+- **Look:** the site is laid out like the gym: white wall, black pads, blue mat. The 30° slant in the logo shapes the buttons and photo cuts, and flame orange is only used for booking a free trial. `_includes/mark.html` is the logo as a vector.
+- **Photos:** use real photos of the gym and its people. `page-mma` and `page-facility` are frames from the gym's YouTube channel.
 - `pricing.html`, `trial.html` and `contact.html` forward addresses from the old Wix site.
 - **Moving to grantsmartialarts.ca:** change `url` and `baseurl` in `_config.yml`, then set the custom domain in GitHub Pages settings.
 
 ## Pages
 
-- **Home** — hero, programs grid, schedule link, philosophy, YouTube, Instagram strip
+- **Home** — hero, hours, programs, philosophy, coaches, YouTube, map
 - **Schedule** — live Gymdesk schedule widget
 - **Programs** — Gi BJJ, No-Gi BJJ, Muay Thai, Kids, Open Mat, MMA Team, Roll Like a Girl — with live-site images + pricing
   - **MMA Team** (`mma.html`) — young FLA competitive team mentored by TJ Grant. Roster: Matt "Tiger" Harnish (#1 contender 145lb), Breton "The Weapon" Maloney (FLA 135lb champ), James Richardson, Dylan "Candyman" Benjamin, Evan "ET" Thom. Links to [fightleagueatlantic.com](https://www.fightleagueatlantic.com).
@@ -27,14 +29,7 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Dark t
 The Schedule page embeds Gymdesk's live schedule widget, so timetable changes are made in Gymdesk.
 
 ### 2. Instagram Feed
-The Instagram strip on the Home page is currently **placeholder gradient tiles** linking to the profile. Needs real post images.
-
-**Options:**
-- **Easiest:** Embed a third-party widget (e.g. [Elfsight](https://elfsight.com), [SnapWidget](https://snapwidget.com)) — copy/paste a script tag, no API key needed.
-- **Proper:** Instagram Basic Display API — requires a Facebook Developer app and a long-lived access token. Token expires every 60 days unless refreshed.
-- **Manual:** Replace gradient tiles with static `<img>` tags pointing to specific post media URLs — works but needs manual updates.
-
-Account: `@grantsmartialarts`
+The placeholder Instagram tiles were removed; the Home page links to `@grantsmartialarts`. A live feed could be added with a widget such as [Elfsight](https://elfsight.com) or [SnapWidget](https://snapwidget.com).
 
 ### 3. Instagram Reels Section
 There's no dedicated Reels section yet. Once the Instagram feed is connected, Reels can be pulled from the same API/widget or embedded individually via `https://www.instagram.com/reel/{id}/embed`.
@@ -42,7 +37,6 @@ There's no dedicated Reels section yet. Once the Instagram feed is connected, Re
 ### 4. YouTube Feed (done)
 Channel: [@GrantsMartialArtsAcademy](https://youtube.com/@GrantsMartialArtsAcademy). The Home page player embeds the channel's uploads playlist (`UUkvBjBRaJ3fe6yvvOA5HOnw`), so new videos appear automatically.
 
-### 5. Minor Polish
-- Mobile: verify all pages look correct on small screens (iPhone SE / 375px width)
-- Programs page images: confirm the 5 Wix CDN images map to the correct disciplines (order assumed from page scrape — may need swapping)
-- Footer social links: currently plain text, could add Instagram/YouTube icon links
+### 5. Photos Needed
+- Roll Like a Girl has no photo of the women's team, so it shows the logo instead
+- BJJ and no-gi would benefit from sharper, larger photos

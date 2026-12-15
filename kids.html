@@ -4,41 +4,42 @@ title: "Kids BJJ & Martial Arts in Dartmouth NS | Grant's Martial Arts"
 description: "Kids martial arts classes in Dartmouth, Nova Scotia, for ages 5 and up, led by TJ Grant and Alex MacDonald. Book a free trial class."
 permalink: /kids
 ---
-  <div style="position:relative; min-height:420px; display:flex; align-items:flex-end; overflow:hidden;">
-    <img loading="lazy" src="{{ '/images/' | relative_url }}hero-kids.webp" alt="Kids program" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1);opacity:0.75;"/>
-    <div style="position:absolute;inset:0;background:linear-gradient(to top, #0a0d14 10%, rgba(10,13,20,0.6) 60%, transparent 100%);"></div>
-    <div class="container" class="prog-detail-hero-content" style="position:relative;padding-bottom:3rem;padding-top:8rem;">
-      <a href="{{ '/programs' | relative_url }}" style="font-size:0.8125rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:0.375rem;margin-bottom:1rem;">← Programs</a>
-      <div class="label mb-1">Youth · Ages 5+</div>
-      <h1 class="display" style="margin-bottom:0.75rem;">Kids Program</h1>
-      <p style="color:var(--text-muted);font-size:1.125rem;max-width:560px;line-height:1.6;">More than martial arts. Kids learn discipline, respect, and confidence in a structured, fun, and safe environment led by TJ Grant and Alex MacDonald.</p>
-    </div>
-  </div>
-  <div class="container" style="padding-top:3rem;padding-bottom:5rem;">
-    <div class="prog-detail-grid" style="display:grid;grid-template-columns:2fr 1fr;gap:3rem;align-items:start;">
-      <div>
-        <h2 class="headline-md mb-3">What to Expect</h2>
-        <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">The kids program is designed to meet children where they are and grow with them. Classes cover foundational BJJ and movement skills, but the emphasis is always on character — showing up, trying hard, respecting classmates, and having fun.</p>
-        <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.25rem;">Our coaches have extensive experience working with youth athletes and understand how to hold attention, build confidence in shy kids, and keep the energy positive for everyone.</p>
-        <p style="color:var(--text-muted);line-height:1.7;">Sibling discounts available. No martial arts experience required — just a willingness to learn and move.</p>
-        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a Free Trial →</a>
-          <a class="btn-secondary" href="{{ '/programs' | relative_url }}">See Pricing</a>
-        </div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:1rem;">
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:1.25rem;padding:1.5rem;">
-          <div class="label mb-2">Head Coaches</div>
-          <div style="display:flex;flex-direction:column;gap:0.5rem;">
-            <div style="font-size:0.9375rem;font-weight:600;">TJ Grant</div>
-            <div style="font-size:0.9375rem;font-weight:600;">Alex MacDonald</div>
-          </div>
-        </div>
-        <div style="background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.18);border-radius:1.25rem;padding:1.5rem;">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--primary);margin-bottom:0.25rem;">$80/mo</div>
-          <div style="font-size:0.8125rem;color:var(--text-muted);">Kids membership · sibling discount available</div>
-          <a class="btn-primary" href="{{ '/programs' | relative_url }}" style="margin-top:1rem;width:100%;justify-content:center;">See All Pricing</a>
-        </div>
+<header class="page-head">
+  <div class="container">
+    <div class="page-head-copy">
+      <a class="back" href="{{ '/programs' | relative_url }}">All programs</a>
+      <h1 class="display">Kids</h1>
+      <p class="lead">More than martial arts. Kids learn discipline, respect and confidence in a structured, fun and safe environment led by TJ Grant and Alex MacDonald. Ages 5 and up.</p>
+      <div class="actions">
+        <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book a free trial</a>
+        <a class="btn-secondary" href="{{ '/schedule' | relative_url }}">See the schedule</a>
       </div>
     </div>
   </div>
+  <div class="page-head-photo"><img src="{{ '/images/' | relative_url }}page-kids.webp" alt="TJ Grant with three kids in gis" /></div>
+</header>
+
+<div class="container split">
+  <div class="prose">
+    <h2 class="headline-lg">What to expect</h2>
+    <p>The kids program is designed to meet children where they are and grow with them. Classes cover foundational BJJ and movement skills, but the emphasis is always on character: showing up, trying hard, respecting classmates and having fun.</p>
+    <p>Our coaches have extensive experience working with youth athletes and understand how to hold attention, build confidence in shy kids, and keep the energy positive for everyone.</p>
+    <p>No martial arts experience required, just a willingness to learn and move.</p>
+  </div>
+  <aside class="facts">
+    <div>
+      <div class="price">$80<small>/mo + tax</small></div>
+      <p>Kids membership. A second child is $45/mo more.</p>
+      <a href="{{ '/programs#pricing' | relative_url }}">See all prices</a>
+    </div>
+    <div>
+      <h2>Head coaches</h2>
+      <ul>
+        <li>TJ Grant</li>
+        <li>Alex MacDonald</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+{% include trial.html %}
