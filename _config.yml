@@ -2,4 +2,6 @@
 # https://www.grantsmartialarts.ca and baseurl to "".
 url: https://sphericalwave.com
 baseurl: /grants-martial-arts
+# Keeps the site out of Google until the gym approves it. Delete this line at launch.
+noindex: true
 exclude: [README.md]

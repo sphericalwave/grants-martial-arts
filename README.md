@@ -8,6 +8,7 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Mobile
 - **Header video:** `video/hero.mp4` on the Home page is a placeholder made from photos. To replace it, keep the same file names and update `images/hero-poster.webp`, the still shown while it loads.
 - **Photos:** use real photos of the gym and its people. `page-mma` and `page-facility` are frames from the gym's YouTube channel.
 - `pricing.html`, `trial.html` and `contact.html` forward addresses from the old Wix site.
+- **Launch:** delete `noindex: true` from `_config.yml`, or Google will never list the site.
 - **Moving to grantsmartialarts.ca:** change `url` and `baseurl` in `_config.yml`, then set the custom domain in GitHub Pages settings.
 
 ## Pages

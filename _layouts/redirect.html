@@ -3,7 +3,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Grant's Martial Arts</title>
+{% if site.noindex %}  <meta name="robots" content="noindex" />
+{% endif %}  <title>Grant's Martial Arts</title>
   <link rel="canonical" href="{{ page.to | split: '#' | first | absolute_url }}" />
   <meta http-equiv="refresh" content="0; url={{ page.to | relative_url }}" />
 </head>
