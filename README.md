@@ -12,8 +12,8 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Dark t
 - **Home** — hero, programs grid, schedule link, philosophy, YouTube, Instagram strip
 - **Schedule** — live Gymdesk schedule widget
 - **Programs** — Gi BJJ, No-Gi BJJ, Muay Thai, Kids, Open Mat, MMA Team, Roll Like a Girl — with live-site images + pricing
-  - **MMA Team** (`page-prog-mma`) — young FLA competitive team mentored by TJ Grant. Roster: Matt "Tiger" Harnish (#1 contender 145lb), Breton "The Weapon" Maloney (FLA 135lb champ), James Richardson, Dylan "Candyman" Benjamin, Evan "ET" Thom. Links to [fightleagueatlantic.com](https://www.fightleagueatlantic.com).
-  - **Roll Like a Girl** (`page-prog-rlag`) — women's BJJ team program, all levels welcome
+  - **MMA Team** (`mma.html`) — young FLA competitive team mentored by TJ Grant. Roster: Matt "Tiger" Harnish (#1 contender 145lb), Breton "The Weapon" Maloney (FLA 135lb champ), James Richardson, Dylan "Candyman" Benjamin, Evan "ET" Thom. Links to [fightleagueatlantic.com](https://www.fightleagueatlantic.com).
+  - **Roll Like a Girl** (`roll-like-a-girl.html`) — women's BJJ team program, all levels welcome
 - **Instructors** — TJ Grant, Alex MacDonald, supporting coaches
 - **Facility** — photos, stats, Google Maps embed
 - **Members** — portal links (GymDesk)

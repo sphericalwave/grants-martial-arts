@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}" />
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
 </head>
 <body>
 
@@ -62,6 +62,6 @@
 
 {% include footer.html %}
 {% include booking.html %}
-<script src="{{ '/app.js' | relative_url }}"></script>
+<script src="{{ '/app.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
