@@ -53,6 +53,28 @@
     }
   }
 
+  /* ── HOME HEADER VIDEO ── */
+  const heroVideo = document.getElementById('heroVideo');
+
+  function toggleHeroVideo() {
+    heroVideo.paused ? heroVideo.play() : heroVideo.pause();
+  }
+
+  if (heroVideo) {
+    const button = document.getElementById('heroPause');
+    const update = () => {
+      button.classList.toggle('paused', heroVideo.paused);
+      button.setAttribute('aria-label', heroVideo.paused ? 'Play background video' : 'Pause background video');
+    };
+    heroVideo.addEventListener('play', update);
+    heroVideo.addEventListener('pause', update);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      heroVideo.autoplay = false;
+      heroVideo.pause();
+    }
+    update();
+  }
+
   /* ── INIT ── */
   if (document.getElementById('scheduleWidget')) startGymdeskWidget('scheduleWidget', 'gymdesk-schedule', 'initSchedule');
   if (location.hash === '#book') openBooking();
