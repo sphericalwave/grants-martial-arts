@@ -26,7 +26,7 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Mobile
 ## Outstanding: Things That Need Fixing
 
 ### 1. Class Schedule (done)
-The Schedule page embeds Gymdesk's live schedule widget, so timetable changes are made in Gymdesk.
+The Schedule page embeds Gymdesk's live schedule widget, so timetable changes are made in Gymdesk. Gymdesk is the source of truth: when it changes, also update the hours on Home, the class days and coaches on the program pages, coach days on Instructors, the open mat time on Programs and the midday times on Facility.
 
 ### 2. Instagram Feed
 The placeholder Instagram tiles were removed; the Home page links to `@grantsmartialarts`. A live feed could be added with a widget such as [Elfsight](https://elfsight.com) or [SnapWidget](https://snapwidget.com).
