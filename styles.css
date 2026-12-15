@@ -20,7 +20,7 @@
       --gutter:        4rem;
     }
 
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 
     body {
       font-family: 'Inter', sans-serif;
@@ -30,10 +30,6 @@
       font-size: 16px;
       line-height: 1.5;
     }
-
-    /* ── PAGES ── */
-    .page { display: none; }
-    .page.active { display: block; }
 
     /* ── NAV ── */
     nav {
@@ -799,6 +795,10 @@
     }
     .booking-help { margin-top: 1rem; font-size: 0.875rem; text-align: center; color: #5a6b80; }
     .booking-help a { color: #1d4ed8; }
+
+    /* Photo fills the card without stretching it, so nothing shifts as it loads */
+    .prog-row-img { position: relative; min-height: 230px; }
+    .prog-row-img img { position: absolute; inset: 0; }
 
     /* ── UTILITY ── */
     .text-center { text-align: center; }

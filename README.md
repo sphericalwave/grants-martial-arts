@@ -1,6 +1,11 @@
 # Grant's Martial Arts Academy — Site
 
-Single-page app (`index.html`) for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Dark theme, mobile-responsive, no framework dependencies.
+Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Dark theme, mobile-responsive, no framework. GitHub Pages builds it with Jekyll on every push to `main`, so there is no build step.
+
+- One HTML file per page (`schedule.html` is served at `/schedule`), each starting with its title, Google description and address.
+- `_layouts/default.html` holds the shared page shell; `_includes/` holds the menu, footer and booking lightbox.
+- `pricing.html`, `trial.html` and `contact.html` forward addresses from the old Wix site.
+- **Moving to grantsmartialarts.ca:** change `url` and `baseurl` in `_config.yml`, then set the custom domain in GitHub Pages settings.
 
 ## Pages
 

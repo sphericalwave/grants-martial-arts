@@ -1,0 +1,5 @@
+# When the site moves to grantsmartialarts.ca, set url to
+# https://www.grantsmartialarts.ca and baseurl to "".
+url: https://sphericalwave.com
+baseurl: /grants-martial-arts
+exclude: [README.md]
