@@ -40,14 +40,8 @@ Account: `@grantsmartialarts`
 ### 3. Instagram Reels Section
 There's no dedicated Reels section yet. Once the Instagram feed is connected, Reels can be pulled from the same API/widget or embedded individually via `https://www.instagram.com/reel/{id}/embed`.
 
-### 4. YouTube Feed
-The YouTube section on the Home page uses a **static placeholder embed** (no real video loaded). Needs the actual channel/video connected.
-
-**Options:**
-- **Single video:** Replace the placeholder `src` with the real YouTube embed URL (`https://www.youtube.com/embed/{VIDEO_ID}`).
-- **Latest video feed:** Use the YouTube Data API v3 (`/search` endpoint) with a public API key to pull the latest videos dynamically.
-
-Channel: confirm YouTube channel ID or handle with the team.
+### 4. YouTube Feed (done)
+Channel: [@GrantsMartialArtsAcademy](https://youtube.com/@GrantsMartialArtsAcademy). The Home page player embeds the channel's uploads playlist (`UUkvBjBRaJ3fe6yvvOA5HOnw`), so new videos appear automatically.
 
 ### 5. Minor Polish
 - Mobile: verify all pages look correct on small screens (iPhone SE / 375px width)
