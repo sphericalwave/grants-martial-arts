@@ -1,16 +1,4 @@
   /* ── NAVIGATION ── */
-  function showPage(id) {
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-    document.getElementById('page-' + id).classList.add('active');
-    document.querySelectorAll('.nav-links a, .nav-drawer-links a').forEach(a => a.classList.remove('active'));
-    const navEl = document.getElementById('nav-' + id);
-    if (navEl) navEl.classList.add('active');
-    const drawerEl = document.getElementById('drawer-' + id);
-    if (drawerEl) drawerEl.classList.add('active');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-    if (id === 'schedule') startGymdeskWidget('scheduleWidget', 'gymdesk-schedule', 'initSchedule');
-  }
-
   function toggleMobileNav() {
     document.body.classList.toggle('nav-open');
     document.querySelector('nav').classList.toggle('nav-open');
@@ -81,3 +69,7 @@
     document.getElementById('price-bjj-mt-combo').innerHTML =
       `<span style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--primary);line-height:1;">${p.combo}</span>`;
   }
+
+  /* ── INIT ── */
+  if (document.getElementById('scheduleWidget')) startGymdeskWidget('scheduleWidget', 'gymdesk-schedule', 'initSchedule');
+  if (location.hash === '#book') openBooking();

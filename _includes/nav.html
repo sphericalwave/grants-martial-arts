@@ -1,0 +1,49 @@
+<!-- ──────────────────────── NAV ──────────────────────── -->
+<nav>
+  <a class="nav-logo" href="{{ '/' | relative_url }}">
+    <img class="nav-logo-img" src="{{ '/images/' | relative_url }}logo.jpg" alt="Grant's Martial Arts logo" />
+    <div class="nav-logo-text">
+      <span class="nav-logo-main">Grant's</span>
+      <span class="nav-logo-sub">Martial Arts</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a></li>
+    <li><a href="{{ '/schedule' | relative_url }}"{% if page.url == '/schedule' %} class="active" aria-current="page"{% endif %}>Schedule</a></li>
+    <li><a href="{{ '/programs' | relative_url }}"{% if page.url == '/programs' %} class="active" aria-current="page"{% endif %}>Programs</a></li>
+    <li><a href="{{ '/instructors' | relative_url }}"{% if page.url == '/instructors' %} class="active" aria-current="page"{% endif %}>Instructors</a></li>
+    <li><a href="{{ '/facility' | relative_url }}"{% if page.url == '/facility' %} class="active" aria-current="page"{% endif %}>Facility</a></li>
+    <li><a href="{{ '/members' | relative_url }}"{% if page.url == '/members' %} class="active" aria-current="page"{% endif %}>Members</a></li>
+    <li><a href="#" onclick="closeMobileNav(); openBooking(); return false;">Book a Trial</a></li>
+  </ul>
+  <a class="nav-cta" href="https://grants-martial-arts-academy.gymdesk.com/signup" target="_blank" rel="noopener">Sign Up</a>
+  <button class="nav-burger" id="navBurger" onclick="toggleMobileNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ──────────────────────── MOBILE DRAWER ──────────────────────── -->
+<div class="nav-drawer-backdrop" onclick="closeMobileNav()"></div>
+<div class="nav-drawer">
+  <div class="nav-drawer-header">
+    <a class="nav-logo" href="{{ '/' | relative_url }}">
+      <img class="nav-logo-img" src="{{ '/images/' | relative_url }}logo.jpg" alt="Grant's Martial Arts logo" />
+      <div class="nav-logo-text">
+        <span class="nav-logo-main">Grant's</span>
+        <span class="nav-logo-sub">Martial Arts</span>
+      </div>
+    </a>
+  </div>
+  <div class="nav-drawer-links">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
+    <a href="{{ '/schedule' | relative_url }}"{% if page.url == '/schedule' %} class="active" aria-current="page"{% endif %}>Schedule</a>
+    <a href="{{ '/programs' | relative_url }}"{% if page.url == '/programs' %} class="active" aria-current="page"{% endif %}>Programs</a>
+    <a href="{{ '/instructors' | relative_url }}"{% if page.url == '/instructors' %} class="active" aria-current="page"{% endif %}>Instructors</a>
+    <a href="{{ '/facility' | relative_url }}"{% if page.url == '/facility' %} class="active" aria-current="page"{% endif %}>Facility</a>
+    <a href="{{ '/members' | relative_url }}"{% if page.url == '/members' %} class="active" aria-current="page"{% endif %}>Members</a>
+    <a href="#" onclick="closeMobileNav(); openBooking(); return false;">Book a Trial</a>
+  </div>
+  <div class="nav-drawer-footer">
+    <a class="btn-primary" href="https://grants-martial-arts-academy.gymdesk.com/signup" target="_blank" rel="noopener" style="width:100%; justify-content:center;">Sign Up</a>
+  </div>
+</div>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}" />
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+  <meta property="og:title" content="{{ page.title | escape }}" />
+  <meta property="og:description" content="{{ page.description | escape }}" />
+  <meta property="og:image" content="{{ '/og-image.jpg' | absolute_url }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / iMessage fallback -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ page.title | escape }}" />
+  <meta name="twitter:description" content="{{ page.description | escape }}" />
+  <meta name="twitter:image" content="{{ '/og-image.jpg' | absolute_url }}" />
+{% if page.url == '/' %}
+  <!-- Business details for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Grant's Martial Arts Academy",
+    "url": "{{ '/' | absolute_url }}",
+    "image": "{{ '/og-image.jpg' | absolute_url }}",
+    "telephone": "+1-902-471-7052",
+    "email": "info@grantsmartialarts.ca",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "900 Windmill Rd, Unit 302",
+      "addressLocality": "Dartmouth",
+      "addressRegion": "NS",
+      "postalCode": "B3B 1P7",
+      "addressCountry": "CA"
+    },
+    "sameAs": [
+      "https://youtube.com/@GrantsMartialArtsAcademy",
+      "https://instagram.com/grantsmartialarts"
+    ]
+  }
+  </script>
+{% endif %}
+  <link rel="icon" type="image/jpeg" href="{{ '/images/logo.jpg' | relative_url }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}" />
+</head>
+<body>
+
+{% include nav.html %}
+<main>
+{{ content }}
+</main>
+
+{% include footer.html %}
+{% include booking.html %}
+<script src="{{ '/app.js' | relative_url }}"></script>
+</body>
+</html>
