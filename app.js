@@ -51,6 +51,7 @@
     const drawerEl = document.getElementById('drawer-' + id);
     if (drawerEl) drawerEl.classList.add('active');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (id === 'survey') loadBookingWidget();
   }
 
   function toggleMobileNav() {
@@ -113,35 +114,18 @@
     renderFullSchedule(filter);
   }
 
-  /* ── SURVEY ── */
-  let currentStep = 1;
+  /* ── GYMDESK BOOKING WIDGET ── */
+  // Loaded on first visit to the booking page: the widget sizes its iframe on
+  // load, which fails while the page is still display:none.
+  let bookingWidgetLoaded = false;
 
-  function updateProgress() {
-    const pct = currentStep === 'complete' ? 100 : (currentStep / 3) * 100;
-    document.getElementById('surveyProgressBar').style.width = pct + '%';
-  }
-
-  function goStep(n) {
-    document.getElementById('step' + currentStep).classList.remove('active');
-    currentStep = n;
-    document.getElementById('step' + n).classList.add('active');
-    updateProgress();
-  }
-
-  function completeSurvey() {
-    document.getElementById('step' + currentStep).classList.remove('active');
-    document.getElementById('stepComplete').classList.add('active');
-    currentStep = 'complete';
-    updateProgress();
-  }
-
-  function toggleOption(el) {
-    el.classList.toggle('selected');
-  }
-
-  function selectSingle(el) {
-    el.closest('.option-grid').querySelectorAll('.option-item').forEach(i => i.classList.remove('selected'));
-    el.classList.add('selected');
+  function loadBookingWidget() {
+    if (bookingWidgetLoaded) return;
+    bookingWidgetLoaded = true;
+    const script = document.createElement('script');
+    script.src = 'https://app.gymdesk.com/js/widgets.js';
+    script.onerror = () => { bookingWidgetLoaded = false; script.remove(); };
+    document.body.appendChild(script);
   }
 
   /* ── BILLING TOGGLE ── */
