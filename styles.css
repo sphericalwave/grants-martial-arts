@@ -312,6 +312,16 @@ blockquote { font-family: var(--heading); font-stretch: 125%; font-weight: 600; 
 .link-row { display: grid; grid-template-columns: 4fr 6fr auto; gap: 3rem; align-items: center; padding: 2.25rem 0; border-top: 1px solid var(--border); }
 .link-row a { min-width: 15rem; }
 
+/* ── PRIVACY AND TERMS ── */
+.legal { padding-top: 3.5rem; padding-bottom: 6rem; }
+.legal > * { max-width: 44rem; }
+.legal h1 { margin-bottom: 0.75rem; }
+.legal h2 { font-size: 1.375rem; margin: 2.5rem 0 0.75rem; }
+.legal p, .legal ul { margin-bottom: 1rem; }
+.legal ul { padding-left: 1.25rem; }
+.legal li { margin-bottom: 0.5rem; }
+.legal-date { color: var(--text-muted); }
+
 /* ── GYMDESK ── white because Gymdesk's widgets are light-themed */
 .schedule-card { background: #fff; padding: 1rem; overflow: hidden; }
 .gymdesk-frame-container iframe { width: 100%; }
