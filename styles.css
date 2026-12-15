@@ -332,7 +332,7 @@
 
     .hero-stats {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem;
     }
 
@@ -848,7 +848,7 @@
       .span-5  { grid-column: span 3; }
       .span-7  { grid-column: span 6; }
       .span-8  { grid-column: span 6; }
-      .hero-content { grid-template-columns: 1fr; }
+      .hero-content { grid-template-columns: minmax(0, 1fr); }
       .philosophy-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .portal-grid { grid-template-columns: 1fr 1fr; }
