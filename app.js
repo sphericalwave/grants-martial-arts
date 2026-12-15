@@ -113,35 +113,41 @@
     renderFullSchedule(filter);
   }
 
-  /* ── SURVEY ── */
-  let currentStep = 1;
+  /* ── BOOKING LIGHTBOX (GYMDESK) ── */
+  const bookingDialog = document.getElementById('bookingDialog');
+  let bookingWidgetLoaded = false;
+  let bookingScrollY = 0;
 
-  function updateProgress() {
-    const pct = currentStep === 'complete' ? 100 : (currentStep / 3) * 100;
-    document.getElementById('surveyProgressBar').style.width = pct + '%';
+  function openBooking() {
+    bookingScrollY = window.scrollY;
+    document.body.classList.add('booking-open');
+    bookingDialog.showModal();
+    loadBookingWidget();
   }
 
-  function goStep(n) {
-    document.getElementById('step' + currentStep).classList.remove('active');
-    currentStep = n;
-    document.getElementById('step' + n).classList.add('active');
-    updateProgress();
+  function closeBooking() {
+    bookingDialog.close();
   }
 
-  function completeSurvey() {
-    document.getElementById('step' + currentStep).classList.remove('active');
-    document.getElementById('stepComplete').classList.add('active');
-    currentStep = 'complete';
-    updateProgress();
-  }
+  // 'close' also fires for Esc. Gymdesk scrolls the page behind the lightbox
+  // between steps, so put the visitor back where they were.
+  bookingDialog.addEventListener('close', () => {
+    document.body.classList.remove('booking-open');
+    window.scrollTo({ top: bookingScrollY, behavior: 'instant' });
+  });
+  bookingDialog.addEventListener('click', e => {
+    if (e.target === bookingDialog) closeBooking();
+  });
 
-  function toggleOption(el) {
-    el.classList.toggle('selected');
-  }
-
-  function selectSingle(el) {
-    el.closest('.option-grid').querySelectorAll('.option-item').forEach(i => i.classList.remove('selected'));
-    el.classList.add('selected');
+  // Loaded on first open: the widget sizes its iframe on load, which fails
+  // while the lightbox is still hidden.
+  function loadBookingWidget() {
+    if (bookingWidgetLoaded) return;
+    bookingWidgetLoaded = true;
+    const script = document.createElement('script');
+    script.src = 'https://app.gymdesk.com/js/widgets.js';
+    script.onerror = () => { bookingWidgetLoaded = false; script.remove(); };
+    document.body.appendChild(script);
   }
 
   /* ── BILLING TOGGLE ── */
