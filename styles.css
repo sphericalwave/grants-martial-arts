@@ -185,6 +185,27 @@ nav.nav-open .nav-burger span:nth-child(3) { transform: translateY(-8px) rotate(
 .photo-mark { background: #fff; display: grid; place-items: center; }
 .photo-mark .mark { width: 46%; }
 
+/* ── PHOTOS PAGE ── */
+.photo-group { padding-bottom: 5rem; }
+.photo-group h2 { margin-bottom: 1.5rem; }
+.photo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.photo-grid .photo { aspect-ratio: 2 / 3; border-radius: 1rem; }
+.photo-grid .wide { grid-column: span 2; aspect-ratio: auto; position: relative; }
+.photo-grid .wide img { position: absolute; inset: 0; }
+.photo-grid img { transition: transform 0.4s; }
+.photo-grid a:hover img { transform: scale(1.03); }
+.photo-dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; background: none; overflow: hidden; }
+.photo-dialog[open] { display: grid; place-items: center; }
+.photo-dialog::backdrop { background: rgba(0,0,0,0.9); }
+.photo-dialog img { height: min(100dvh - 2rem, 150vw); max-width: 100vw; object-fit: contain; background: center / contain no-repeat; }
+.photo-dialog button { position: absolute; width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgba(0,0,0,0.6); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.photo-dialog button:hover { background: #000; }
+.photo-dialog :focus-visible { outline-color: #fff; outline-offset: -3px; }
+.photo-close { top: 1rem; right: 1rem; }
+.photo-prev { left: 1rem; top: calc(50% - 24px); }
+.photo-next { right: 1rem; top: calc(50% - 24px); }
+body:has(.photo-dialog[open]) { overflow: hidden; }
+
 /* ── PROGRAMS ON HOME ── */
 .programs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3.5rem 2rem; }
 .program { grid-column: span 2; color: inherit; text-decoration: none; }
@@ -352,7 +373,7 @@ footer a:hover { text-decoration: underline; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.3); font-size: 0.9375rem; }
 
 /* ── RESPONSIVE ── */
-/* The full menu needs about 1160px */
+/* The full menu needs about 1195px */
 @media (max-width: 1200px) {
   nav { gap: 0.75rem; }
   .nav-links { display: none; }
@@ -405,6 +426,9 @@ footer a:hover { text-decoration: underline; }
   .hero-wall { height: 108vw; }
   .hero-wall .mark { left: 0; width: 104%; top: 1rem; }
   .programs { grid-template-columns: 1fr; gap: 2.5rem; }
+  .photo-group { padding-bottom: 3.5rem; }
+  .photo-grid { grid-template-columns: 1fr 1fr; gap: 0.625rem; }
+  .photo-grid .wide { aspect-ratio: 3 / 2; }
   .program, .program.wide { grid-column: auto; }
   .program-row, .owner { gap: 1.5rem; }
   .price-notes { gap: 2rem; margin-top: 2.5rem; }

@@ -1,0 +1,116 @@
+# Photos page. Each photo comes from the gym's Google Drive folder:
+# https://drive.google.com/drive/folders/1hI0W6onc9oTOO9R14w50RNMfIADLertI
+# To add one, copy an entry (number = the number in the file name, drive = the ID
+# in its share link), then run scripts/get-photos.sh and commit the new images.
+# "wide: true" is for landscape photos. Rows are four across and a wide photo takes two.
+# Photos 001 to 113 are mostly the kids' class: get the parents' consent first.
+- title: Brazilian Jiu Jitsu
+  photos:
+    - number: "226"
+      drive: 1TpU7Np9vq_jRZ--iLnuZNtiO7Qxe3CtX
+      wide: true
+      alt: "The mats during a jiu jitsu class"
+    - number: "230"
+      drive: 1v-hcvC9DVP1qdYaHPxG1bbWwADBDZ7kG
+      alt: "Two women training, one standing to pass the other's guard"
+    - number: "225"
+      drive: 1osa1Q_D1ZZG6xX8ZmSP58sNRFnI_rcM0
+      alt: "Two people drilling a guard pass while a blue belt watches"
+    - number: "234"
+      drive: 1U6GAeIvAhNrLtPq7bhbr5HeN5VNU1Xi8
+      alt: "A woman in a blue gi working inside her partner's guard"
+    - number: "222"
+      drive: 1ul0bU4qIGeYJg1T-aBViLU2mLmpGmibe
+      alt: "Two people sparring under the Grant's logo"
+    - number: "246"
+      drive: 1I0K8o2MMSVA0woEo-AONdFR0byg0Csn6
+      wide: true
+      alt: "A black belt setting up an armlock on a purple belt"
+    - number: "263"
+      drive: 1xmZUp35WGT4qApcDLC_fK44yzof7DHW9
+      alt: "A brown belt slapping hands with his partner before a roll"
+    - number: "268"
+      drive: 1Gw2wDlTSpRMFvPBrVtKIV9-wP8ICS28y
+      alt: "Two women sparring, one playing guard from her back"
+    - number: "275"
+      drive: 1n6WtxksWE4aKKYVaQ3qHy7ZSgFIUVVJ1
+      alt: "A blue belt working from guard, seen from behind"
+    - number: "231"
+      drive: 1DqeaQEgD6wNpPU9axfnkTKJazIdz6yze
+      alt: "A man in a blue gi leaning in to pass his partner's guard"
+    - number: "256"
+      drive: 1gF6VDcDPa0P984bB6q4GC7K6kmtP-dWR
+      wide: true
+      alt: "A coach on his back sweeping a partner in a blue gi"
+    - number: "289"
+      drive: 1y6nC6CJ-HpignGZThA-17ZJZ0NLseuu3
+      alt: "A coach talking with a student between rounds"
+    - number: "285"
+      drive: 1f8lGV0pqHycODA6JSmysuY0qoLxi-nEm
+      alt: "Two people gripping up from open guard"
+- title: Muay Thai
+  photos:
+    - number: "181"
+      drive: 19V6awM4fRlq-9gb9qLKJe0HGXXwEsHXH
+      wide: true
+      alt: "A kick landing on the Thai pads"
+    - number: "168"
+      drive: 1AeLbIl0zpJobqgEXjvW6HiEO8VN7h6Rh
+      alt: "A man laughing as he kicks the pads"
+    - number: "138"
+      drive: 159cTLQRKhqGovqh-b1RoCmMBNkWUHlTL
+      alt: "A woman throwing a cross in hand wraps"
+    - number: "151"
+      drive: 13ql-LmefrjDUgK-GICabitZOdgQ9etxI
+      alt: "A man throwing a cross at the Thai pads"
+    - number: "184"
+      drive: 1qK4VFZ3HFpGU4_9MSg1bFVVELzMQmKT5
+      alt: "A man throwing a hook at the Thai pads"
+    - number: "132"
+      drive: 10i8sFb8wh7iAGOJrGg4vZ2yGHw1g7w7D
+      wide: true
+      alt: "A coach correcting a student's guard"
+    - number: "158"
+      drive: 1iWR0r_FYcE7GT9vKCMIcjWZDrLWo3C08
+      wide: true
+      alt: "A jab hitting the Thai pads"
+    - number: "210"
+      drive: 1BXtFXYlTX5HuLN8tmRsyfGE06m5-6x8f
+      alt: "A man throwing a knee at the heavy bag"
+    - number: "170"
+      drive: 1SHpkC5Rt8WDq5lnWE-lPne4HqxBWLGsV
+      alt: "A knee landing on the pads during a combination"
+    - number: "143"
+      drive: 1Bl-J4A5XSZ6vU9pz1qg6TXQ2x8AaOzGt
+      alt: "Close-up of hands strapped into Thai pads"
+    - number: "136"
+      drive: 1gsSreMvUeRzOITKTedPY1l3lqsmY3F8g
+      alt: "A man in his fighting stance in front of the heavy bags"
+    - number: "154"
+      drive: 1pyYxJQvik6FmX-B92q5uSb6Xe6Lyv1KV
+      alt: "A high kick thrown at a partner holding pads"
+    - number: "188"
+      drive: 1cquiASfeWGsCxF4ni2HGvWimAD93Qipz
+      alt: "Two people working in close on the pads"
+- title: Around the gym
+  photos:
+    - number: "217"
+      drive: 1Z3Gwzzvl8q6CBWlKUJID9RTdXOhQWMzB
+      wide: true
+      alt: "A class lined up along the wall, bowing to finish"
+    - number: "167"
+      drive: 1sS3i4idVEAf-Xml8tM3ylT385J9m7im_
+      alt: "A golden retriever with a tennis ball in its mouth beside the mats"
+    - number: "218"
+      drive: 1CaBqNh01XlBkHAMw6fRM5VuA4hxJLGXl
+      alt: "A coach giving high fives at the end of class"
+    - number: "002"
+      drive: 1c2IdXML5TqQEISBR3rG0_9B9WbaamAcr
+      alt: "The Grant's logo on the back of a black belt's white gi"
+    - number: "115"
+      drive: 1q4LtncyedqQjqpoJ94_JqUerv0sv-V5H
+      alt: "A coach demonstrating a Muay Thai stance"
+    - number: "145"
+      drive: 1SbcGlUcoZsZbTKVUHY2m4oQyCbgz4Cin
+      wide: true
+      alt: "Two people working pads under the Grant's logo"

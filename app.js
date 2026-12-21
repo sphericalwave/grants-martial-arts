@@ -75,6 +75,43 @@
     update();
   }
 
+  /* ── PHOTO LIGHTBOX ── */
+  const photoDialog = document.getElementById('photoDialog');
+  const photoLinks = [...document.querySelectorAll('.photo-grid a')];
+  let photoIndex = 0;
+
+  function showPhoto(index) {
+    photoIndex = (index + photoLinks.length) % photoLinks.length;
+    const full = document.getElementById('photoFull');
+    const small = photoLinks[photoIndex].querySelector('img');
+    // The small photo fills the space until the full one arrives.
+    full.style.backgroundImage = `url("${small.src}")`;
+    full.style.aspectRatio = photoLinks[photoIndex].classList.contains('wide') ? '3 / 2' : '2 / 3';
+    full.removeAttribute('src');
+    full.src = photoLinks[photoIndex].href;
+    full.alt = small.alt;
+  }
+
+  function stepPhoto(by) {
+    showPhoto(photoIndex + by);
+  }
+
+  if (photoDialog) {
+    photoLinks.forEach((link, i) => link.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      showPhoto(i);
+      photoDialog.showModal();
+    }));
+    photoDialog.addEventListener('click', e => {
+      if (e.target === photoDialog) photoDialog.close();
+    });
+    photoDialog.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') stepPhoto(-1);
+      if (e.key === 'ArrowRight') stepPhoto(1);
+    });
+  }
+
   /* ── INIT ── */
   if (document.getElementById('scheduleWidget')) startGymdeskWidget('scheduleWidget', 'gymdesk-schedule', 'initSchedule');
   if (location.hash === '#book') openBooking();
