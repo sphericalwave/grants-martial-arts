@@ -1,0 +1,34 @@
+---
+layout: default
+title: "Photos | Grant's Martial Arts, Dartmouth NS"
+description: "Photos of Brazilian Jiu Jitsu and Muay Thai classes at Grant's Martial Arts in Dartmouth, Nova Scotia."
+permalink: /photos
+---
+<header class="page-head plain">
+  <div class="container">
+    <div class="page-head-copy">
+      <h1 class="display">Photos</h1>
+      <p class="lead">A Saturday at the academy. Select a photo to see it full size.</p>
+    </div>
+  </div>
+</header>
+
+{% for group in site.data.photos %}
+<section class="container photo-group">
+  <h2 class="headline-lg">{{ group.title }}</h2>
+  <div class="photo-grid">
+    {% for p in group.photos %}
+    <a class="photo{% if p.wide %} wide{% endif %}" href="{{ '/images/photos/' | relative_url }}{{ p.number }}.webp"><img loading="lazy" src="{{ '/images/photos/' | relative_url }}{{ p.number }}-small.webp" alt="{{ p.alt | escape }}" /></a>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
+<dialog class="photo-dialog" id="photoDialog" aria-label="Photo">
+  <img id="photoFull" alt="" />
+  <button class="photo-close" onclick="photoDialog.close()" aria-label="Close">✕</button>
+  <button class="photo-prev" onclick="stepPhoto(-1)" aria-label="Previous photo">‹</button>
+  <button class="photo-next" onclick="stepPhoto(1)" aria-label="Next photo">›</button>
+</dialog>
+
+{% include trial.html %}

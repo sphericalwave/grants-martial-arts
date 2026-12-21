@@ -20,6 +20,7 @@ Static site for [grantsmartialarts.ca](https://www.grantsmartialarts.ca). Mobile
   - **Roll Like a Girl** (`roll-like-a-girl.html`) — women's BJJ team program, all levels welcome
 - **Instructors** — TJ Grant, Alex MacDonald, supporting coaches
 - **Facility** — photos, stats, Google Maps embed
+- **Photos** — class photos picked from the gym's [Google Drive folder](https://drive.google.com/drive/folders/1hI0W6onc9oTOO9R14w50RNMfIADLertI). To add or remove one, edit `_data/photos.yml` and run `scripts/get-photos.sh`. Changes in Drive don't reach the site on their own.
 - **Members** — portal links (GymDesk)
 - **Book a Trial** (`bookingDialog`) — lightbox with the Gymdesk booking widget, opened from any page
 
